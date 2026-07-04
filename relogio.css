@@ -1,0 +1,143 @@
+*{margin: 0%;
+padding: 0%;}
+
+.lista{
+    display: grid;
+    grid-template-columns: 150px 150px 150px 40px 40px 200px ;
+    font-size: 35px;
+    gap: 50px;
+    list-style-type: none; 
+    margin: 0;
+    max-width: 100vh;
+   
+
+    position: relative;
+    bottom: 90px;
+    left: 400px;
+}
+.cabeçario{
+    background-color: rgb(252, 208, 127);
+     height: 150px; 
+
+}
+
+.logo{
+width: 250px;
+position: relative;
+right: 30px;
+}
+.relogio1{
+    border-radius: 12%;
+    box-shadow: 4px 8px 15px rgba(0, 0, 0, 0.473);
+
+    position: relative;
+    left: 800px;
+    top: 100px;
+}
+a{
+color: black;
+}
+body{
+    background-color: #fffa6754;
+}
+.frase1{
+    position: relative;
+    bottom: 250px;
+}
+.perfil{
+height: 40px;
+width: 40px;
+}
+.barra{
+height: 40px;
+width: 300px;    
+}
+.background1{
+    position: relative;
+    top: 200px;
+    height: 100px;
+    background-color:rgb(252, 208, 127);
+    width: 100%;
+}
+.textinho{
+    text-align: center;
+    position: relative;
+    top: 30px;
+}
+.titulo2{
+position: relative;
+top: 220px;
+left: 840px;
+width: 250px;
+}
+.imga{
+  width: 400px;
+    position: relative;
+    top: 420px;
+    left: 100px;
+   border: 1px solid #f50000; 
+   border-radius: 25px;
+   display: inline-block;
+   overflow: hidden; 
+
+}
+.alvo{
+height: 350px;
+}
+.quemsomos{
+    display: grid;
+grid-template-columns: 420px 420px 420px;
+gap: 100px;
+position: relative;
+left: 120px;
+
+}
+.imgh{
+  width: 400px;
+    position: relative;
+    top: 420px;
+    left: 100px;
+   border: 1px solid #000000; 
+   border-radius: 25px;
+   display: inline-block;
+   overflow: hidden; 
+}
+.imgn{
+   width: 400px;
+    position: relative;
+    top: 420px;
+    left: 100px;
+   border: 1px solid #0045ac; 
+   border-radius: 25px;
+   display: inline-block;
+   overflow: hidden;  
+}
+.textao{
+    position: relative;
+    top: 430px;
+    left: 100px;
+    list-style-type: none;
+    display: grid;
+grid-template-columns: 420px 420px 420px;
+gap: 100px;
+position: relative;
+left: 120px;
+
+
+}
+.txt1{
+position: relative;
+font-size:40px ;
+left: 80px;
+
+}
+.txt2{
+position: relative;
+font-size:40px ;
+left: 100px;
+}
+.txt3{
+position: relative;
+font-size:40px ;
+left: 100px;
+}
